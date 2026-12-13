@@ -1,0 +1,64 @@
+.research-color {
+	display: inline-block;
+	font-size: 25pt;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	align-self: center;
+}
+
+.research-text {
+	color: #ffffff;
+}
+
+ul {
+	list-style: none;
+	padding-left: 0;
+}
+
+.right_align {
+	width: 10em;
+	text-align: center;
+}
+
+.lidiv-class {
+	padding-left: 0.5%;
+	padding-right: 0.5%;
+	width: 98%;
+	flex-direction: row;
+	display: flex;
+	gap: 0.4em;
+	border: 5px solid #252525;
+	border-radius: 5px;
+	align-items: stretch;
+}
+
+.exdat-class {
+	align-items: stretch;
+	justify-content: center;
+	display: flex;
+	margin-left: auto;
+	height: auto;
+}
+.exdat-class * {
+	width: 10em;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+.idx-span {
+	width: 2em;
+	text-align: center;
+}
+
+.research-field {
+	padding: 0.25em 0.5em;
+	border: 1px solid #FFFFFF;
+	border-radius: 0.25em;
+}
+
+:root {
+	background-color: #121215;
+}

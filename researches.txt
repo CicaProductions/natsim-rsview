@@ -1,0 +1,104 @@
+Upg 1, Irrigation: +5% Farming Boost | Req: None | Cost: 1
+Upg 2, Swords: Unlock Swords | Req: None | Cost: 1
+Upg 3, Bows: Unlock Bows | Req: None | Cost: 1
+Upg 4, Shields: Unlock Shields | Req: None | Cost: 1
+Upg 5, Basic Kinetic Weaponry: Unlock Muskets, Cannons, and Catapults | Req: Upg 2, 3, 4 | Cost: 1
+—------------------------[Furnace Level 1]—------------------------
+Upg 6, BAR: Unlock Bolt Action Rifle | Req: Upg 5 | Cost: 4
+Upg 7, BLC: Unlock Breach Loaded Cannon | Req: Upg 6 | Cost: 4
+Upg 8, Prospecting: +10% Mining Boost | Req: None | Cost: 4
+Upg 9, Land Allocation: +5% Farming Boost | Req: Upg 8 | Cost: 4
+Upg 10, Basic Organization: +15% Influence Boost | Req: Upg 8 | Cost: 4
+—------------------------[Furnace Level 2]—------------------------
+Upg 11, Better Irrigation: +5% Farming Boost | Req: None | Cost: 16
+Upg 12, Better Leadership: +10% Influence Boost | Req: None | Cost: 16
+Upg 13, Education: 0.5% of your population will now be educated after growing up | Req: FL2 | Cost: 4
+Upg 14, Better Mining: +10% Mining gain | Req: Upg 11, 13 | Cost:16
+Upg 15, Better Organization: +15% Research speed | Req: Upg 12, 13 | Cost: 16
+—------------------------[Furnace Level 3]—------------------------
+Upg 16, Better Farming: +5% Farming Boost | Req: Upg 13 | Cost: 64
+Upg 17, Better Education: +0.25% Education  | Req: Upg 13 | Cost: 64
+Upg 18, Better Prospecting: +5% Mining Boost | Req: Upg 16 | Cost: 64
+Upg 19, Better Cooperation: +0.05 Research Exponent Coefficient  | Req: Upg 17 | Cost: 64
+Upg 20, Better Forging: +50% Sword Power | Req: Upg 18 | Cost: 64
+—------------------------[Furnace Level 4]—------------------------
+Upg 21, BORA: Unlocks BORA | Req: FL4 | Cost: 512
+Upg 22, Tractors: Unlocks Tractors | Req: Upg 21 | Cost: 256
+Upg 23, Cyclic Farming: +10% Farming boost | Req: None | Cost: 256
+Upg 24, Proper Education: +0.25% Education | Req: None | Cost: 256
+Upg 25, Proper Leadership: +15% Influence | Req: None | Cost: 256
+Upg 26, RAC: Unlocks Rotary Autocannons | Req: None | Cost: 256
+—------------------------[Furnace Level 5]—------------------------
+Upg 27, Fertilizer: +20% Farming Boost | Req: None | Cost: 1024
+Upg 28, Internal Combustion Engine: Unlocks Internal Combustion Engine | Req: FL5 | Cost: 1024
+Upg 29, DES: Unlocks Diesel Electric Submarine(T1 Subs), and Torpedoes | Req: Upg 28 | Cost: 1024
+Upg 30, Blimps: Unlocks Blimps | Req: FL5 | Cost: 1024
+Upg 31, Efficient Drilling: +15% Mining Boost | Req: Upg 27 | Cost: 1024
+Upg 32, Scientific Method: +50% Research Boost | Req: None | Cost:1024
+—------------------------[Furnace Level 6]—------------------------
+Upg 33, SAR: Unlocks Semi Automatic Rifle | Req: None | Cost: 4096
+Upg 34, Land Sectioning: +15% Farming Boost | Req: None | Cost: 4096
+Upg 35, Basic Geology: +10% Mining Boost | Req: Upg 34 | Cost: 4096
+Upg 36, Smarter Leadership: +10% Influence Boost | Req: None | Cost: 4096
+Upg 37, Machine Gun: Unlocks Machine Gun | Req: Upg 33 | Cost: 4096
+Upg 38, Better Drilling: +0.05 BORA Exponent Factor | Req: None | Cost: 4096
+—------------------------[Furnace Level 7]—------------------------
+Upg 39, Aircraft: Unlocks T1 Aircraft | Req: None | Cost: 16,384
+Upg 40, Ammonia Synthesis: +50% Farming Boost | Req: None | Cost: 16,384
+Upg 41, Battleship: Unlocks T1 Battleship, T1 Aircraft Carriers, And Sonars | Req: None | Cost: 16,384
+Upg 42, Special Relativity: Is Needed for General Relativity | Req: None | Cost: 164K
+Upg 43, Better Subs: Unlocks T2 Subs, And Depth Charges | Req: None | Cost: 16,384
+Upg 44, Better Geology: +15% Mining Boost | Req: None | Cost: 16,384
+Upg 45, Schooling: +1% Educated Population | Req: Upg 40 | Cost:16,384
+—------------------------[Furnace Level 8]—------------------------
+Upg 46, AT Guns: Unlocks Anti Tank Guns and Anti-Air guns | Req: None | Cost: 65,536
+Upg 47, First Tanks: Unlocks T1 Tanks | Req: None | Cost: 65,536
+Upg 48, General Relativity: This is needed for Quantum Physics | Req: Upg 42  | Cost: 524K
+Upg 49, Salt The Earth: War will now reduce crop yield for enemies by 10% | Req: None | Cost: 65,536
+Upg 50, Chemical Warfare: Unlocks Mustard Gas | Req: None | Cost: 65,536
+Upg 51, Gas Masks: Allows your troops to survive mustard gas | Req: Upg 50 | Cost: 65,536 
+Upg 52, Deep Aquifer Tapping: +75% Farming Boost but /1.5 drought chance | Req: None | Cost: 65,536
+—------------------------[Furnace Level 9]—------------------------
+Upg 53, Bomber Planes: Unlocks Bomber Planes | Req: None | Cost: 262K
+Upg 54, Advanced Geology: +20% Mining Boost | Req: None | Cost: 262K
+Upg 55, Quantum Physics: Yet another requirement for Nukes | Req: Upg 48 | Cost: 4M
+Upg 56, Theory of Economics: +35% Influence Boost  | Req: None | Cost: 262K
+Upg 57, Science Innovation: +50% Research Boost | Req: None | Cost: 262K
+Upg 58, Scientific Consensus: +0.05 Research Exponent Coefficient  | Req: None | Cost: 262K
+Upg 59, Education^2: +1.5% Educated Population | Req: Upg 57, 58 | Cost: 262K
+—------------------------[Furnace Level 10]—------------------------
+Upg 60, High Caliber Tank Rounds: Prerequisite to T2 Tanks | Req: None | Cost: 1M
+Upg 61, Patriotism: Allows you to enlist an extra 5% of your population at once | Req: None | Cost: 1M
+Upg 62, Drought Prevention: /1.5 drought chance again | Req: None | Cost: 1M
+Upg 63, FAR: Unlocks Full Automatic Rifle | Req: None | Cost: 1M
+Upg 64, Tungsten Drill: +0.05 BORA Exponent Factor | Req: None | Cost: 1M
+Upg 65, Drought Suppression: Unlocks Drought Suppression Factor | Req: Upg 62 | Cost: 1M
+Upg 66, Early Computation: +0.05 Research Exponent Coefficient | Req: None | Cost: 1M
+—------------------------[Furnace Level 11]—------------------------
+Upg 67, Better Tanks: Unlocks Tier 2 Tanks | Req: Upg 60 | Cost: 4M
+Upg 68, Famine: Extends to Upg 49 effect to 25% | Req: Upg 49 | Cost: 4M
+Upg 69, Anti-Air v2: Upgrades Anti-Air Missiles | Req: None | Cost: 4M
+Upg 70, Jets: Unlocks Basic Jets | Req: None | Cost: 4M
+Upg 71, Cruise Missiles: Unlocks Basic Cruise Missiles | Req: None | Cost: 4M
+Upg 72, Guided Bombers: Upgrades Bomber Planes | Req: None | Cost: 4M
+Upg 73, Proximity Fuses: Unlocks Basic Cruise Missiles | Req: None | Cost: 4M
+Upg 74, Baby Boom: Population increases slightly faster when the economy is good | Req: FL7 | Cost: 8M
+—------------------------[Furnace Level 12]—------------------------
+Upg 75, Better College: +1.5% Educated Population | Req: None | Cost: 17M
+Upg 76, Drill Operators: Educated Miners now contribute 10x as much to the BORA cap | Req: Upg 75 | Cost: 17M
+Upg 77, Well Fed: Boosts Ore Output if your nation gets more than 100x its needed food | Req: Upg 75 | Cost: 17M
+Upg 78, Regulated: Boosts Ore Output if your nation gets more than 250x its needed influence, and adds a new government buff milestone | Req: Upg 75 | Cost: 17M
+Upg 79, HyperScaling: +1% Population Boost | Req: Upg 75 | Cost: 34M
+Upg 80, Plutonium: Is needed for nuclear weapons | Req: Upg 55 | Cost: 17M
+Upg 81, Geography: Instantly explores the entire map and gives you discovery credit over anything new | Req: None | Cost: 17M
+Upg 82, The Power of The Atom: Unlocks Nuclear Weapons | Req: Upg 80 | Cost: 34M
+—------------------------[Furnace Level 13]—------------------------
+Upg 83, Center-pivot irrigation: +100% Farming Boost | Req: FL13 | Cost: 67M
+Upg 84, Continuous Drilling: +100% Mining Boost | Req: Upg 83 | Cost: 67M
+Upg 85, Stronger Leadership: +100% Influence Boost | Req: Upg 83 | Cost: 67M
+Upg 86, Quantum Electrodynamics: +100% Research Boost | Req: Upg 83 | Cost: 67M
+Upg 87, Scalar^2: +1% Population Boost | Req: FL13 | Cost: 134M
+Upg 88, Boosting: +50% Farming, Mining, Influence, and Research Boost | Req: Upg 83, 84, 85, 86 | Cost: 134M
+Upg 89, Basic Computation: +0.1 Research Exponent Coefficient | Req: None | Cost: 134M
+Upg 90, Earth Shattering: Removes focus nerf to Mining if there is one | Req: None | Cost: 134M
+—------------------------[Furnace Level 14]—------------------------
